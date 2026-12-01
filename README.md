@@ -1,6 +1,6 @@
 # chap releases
 
-Prebuilt binaries of CHAP (Consent-Honoring Agent Platform), a coding agent that only does what you have consented to. Its tools run inside a sandboxed virtual machine, and its capabilities come from WebAssembly plugins.
+Prebuilt binaries of CHAP, an agent harness focused on security, privacy and extensibility. Its tools run inside a sandboxed virtual machine, and its capabilities come from WebAssembly plugins.
 
 This repository only hosts releases; the source is not public.
 
@@ -9,7 +9,7 @@ This repository only hosts releases; the source is not public.
 ### macOS (Apple Silicon)
 
 ```sh
-brew install luizribeiro/chap/chap
+brew install luizribeiro/tap/chap
 ```
 
 ### Linux (x86_64 and ARM64)
