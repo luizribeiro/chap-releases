@@ -24,7 +24,7 @@ The installer honours `CHAP_VERSION`, `CHAP_INSTALL_DIR` (default `~/.local/shar
 
 ## First run
 
-Create `~/.config/chap/chap.json`. The Linux installer renders one from `share/chap/chap.json.in`; Homebrew prints the equivalent steps in its caveats. Set `base_url`, `model`, and `api_key_env` for your OpenAI-compatible provider, then export the named API key:
+Create `~/.config/chap/chap.json`. The Linux installer renders one from `share/chap/chap.json.in`; Homebrew prints the equivalent steps in its caveats. Set `base_url`, a `models` map with `default_model`, and `api_key_env` for your OpenAI-compatible provider, then export the named API key:
 
 ```sh
 export OPENAI_API_KEY="..."
